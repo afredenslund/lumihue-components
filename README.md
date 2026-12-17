@@ -94,3 +94,7 @@ There is nothing to install; the tests run against a bridge made of code in
 [test/simulated-bridge.mjs](test/simulated-bridge.mjs), so no lights are touched.
 A new component gets its own folder in `components/` with a README, and follows the
 rules in [AGENTS.md](AGENTS.md).
+
+## License
+
+[MIT](LICENSE). Use it, change it and share it, as long as the license text stays with it.
