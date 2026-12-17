@@ -1,0 +1,14 @@
+{
+  "name": "lumihue-components",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Light components that run on your own Philips Hue Bridge. First one: an adaptive motion sensor that learns how long you stay.",
+  "type": "module",
+  "bin": { "lumihue": "bin/lumihue.mjs" },
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "lumihue": "node bin/lumihue.mjs"
+  },
+  "files": ["bin", "lib", "components", "skills", "AGENTS.md"]
+}
