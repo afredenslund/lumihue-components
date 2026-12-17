@@ -25,8 +25,9 @@ You need:
 
 - a Hue Bridge and at least one Hue motion sensor, placed in a room in the Hue app
 - a few scenes in that room, for example one for the day and one for the night
-- an AI that runs on a computer at home, such as Claude Code or Codex. A chat in
-  the browser cannot reach your bridge.
+- an AI app on a computer at home. I use the Claude desktop app, in its Code tab.
+  Desktop apps from other AIs can probably do it too, if they can run programs on
+  your computer. A chat in the browser cannot reach your bridge.
 - [Node.js](https://nodejs.org) 22 or newer
 
 Then:
