@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="224" viewBox="0 0 480 224" role="img" font-family="Arial, Helvetica, sans-serif">
+<title>Someone moved, and the light stays longer</title>
+<defs><pattern id="warning" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="6" fill="#a8b5bc" opacity="0.45"/></pattern></defs>
+<rect x="1" y="1" width="478" height="222" rx="12" fill="#30393f" stroke="#dcf99d" stroke-width="2"/>
+<text x="20" y="34" font-size="14" fill="#a8b5bc">Status: waiting for quiet, then the countdown starts</text>
+<text x="20" y="62" font-size="17" fill="#f2f4f2">Waiting time: 30 minutes</text>
+<text x="20" y="86" font-size="13" fill="#a8b5bc">The last 5 minutes are dimmed as a warning.</text>
+<rect x="380.8" y="102" width="79.2" height="12.8" rx="6.4" fill="#555d62"/>
+<g>
+<rect x="20" y="102" width="373.6" height="12.8" rx="6.4" fill="#111518"/>
+<path d="M331.3 102H387.2a6.4 6.4 0 0 1 0 12.8H331.3a6.4 6.4 0 0 0 0 -12.8z" fill="url(#warning)"/>
+</g>
+<rect x="20" y="102" width="12.8" height="12.8" rx="6.4" fill="#dcf99d"/>
+<text x="175.7" y="135" font-size="12" fill="#dcf99d" text-anchor="middle" font-weight="700">On</text>
+<text x="175.7" y="152" font-size="12" fill="#dcf99d" text-anchor="middle" font-weight="700">25 min</text>
+<text x="362.5" y="135" font-size="12" fill="#a8b5bc" text-anchor="middle">Extend</text>
+<text x="362.5" y="152" font-size="12" fill="#a8b5bc" text-anchor="middle">5 min</text>
+<text x="426.8" y="135" font-size="12" fill="#a8b5bc" text-anchor="middle">Undo</text>
+<text x="426.8" y="152" font-size="12" fill="#a8b5bc" text-anchor="middle">3 min</text>
+<path d="M31.2 177.9a4.5 4.5 0 0 1 0 6.3M24.9 177.9a4.5 4.5 0 0 0 0 6.3M33.6 175.4a8 8 0 0 1 0 11.2M22.4 175.4a8 8 0 0 0 0 11.2" fill="none" stroke="#dcf99d" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="28" cy="181" r="1.6" fill="#dcf99d"/>
+<text x="46" y="186" font-size="14" fill="#dcf99d" font-weight="700">Activity</text>
+<text x="20" y="208" font-size="13" fill="#dcf99d">Last activity: 19:53:20 · Sensor by the door</text>
+</svg>

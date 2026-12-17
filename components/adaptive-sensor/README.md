@@ -6,6 +6,16 @@ You walk in, and the room's scene comes on. After 15 minutes without activity it
 turns off, but the last 5 minutes are dimmed as a warning. Move during the warning,
 and your light comes back and waits 30 minutes next time, then 45, then 60.
 
+<p>
+<img width="400" src="images/counting-down.svg" alt="1. The room is quiet, and the bar fills. 10 of the 15 minutes are left.">
+<img width="400" src="images/dimmed.svg" alt="2. The bar has reached the striped part, Extend. The light is dimmed, with 2 minutes left.">
+<img width="400" src="images/stays-longer.svg" alt="3. Someone moved. The bar starts again, and the waiting time is now 30 minutes.">
+<img width="400" src="images/gone-out.svg" alt="4. The 30 minutes have passed and the light is off. The last part, Undo, fills for 3 minutes.">
+</p>
+
+Quiet, dimmed, still there, gone. The cards are from LumiHue, the app this came from;
+the component itself has no screen.
+
 - **Too late?** For 3 minutes after it has gone out, any activity brings the same
   light back and makes the wait longer. Turning it on with a switch counts too.
 - **Left for real?** After those minutes the next visit starts again at 15.

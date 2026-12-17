@@ -57,4 +57,6 @@ To change something, edit the file, plan again and install again. To stop, run
 - A changed rule needs a behaviour test. `test/reference-rules.json` is the version
   that was proven in a home; explain every difference from it.
 - `ROUNDS=500 node --test test/random.test.mjs` tries many random evenings.
+- The cards in the guides are drawn from the default settings by
+  `components/adaptive-sensor/images/draw.mjs`. Run it when those change.
 - Never commit keys, addresses, copies of a bridge or names from a real home.

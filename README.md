@@ -10,6 +10,11 @@ writes the rules.
 | --- | --- |
 | [Adaptive sensor](components/adaptive-sensor/README.md) | The light learns how long you stay. It dims as a warning before it turns off, and if you are still there, it waits longer next time. |
 
+![A card with a bar that fills while the room is quiet. The waiting time is 15 minutes: on for 10, dimmed for 5, and 3 more to undo.](components/adaptive-sensor/images/counting-down.svg)
+
+The card is from LumiHue, the app this came from. The component has no screen of
+its own: it runs on the bridge, and `status` tells you the same in words.
+
 > **Status: early.** The adaptive sensor's rules have run in one home since
 > October 2026. This installer has so far only been tested against a simulated
 > bridge, not yet on a real one.
